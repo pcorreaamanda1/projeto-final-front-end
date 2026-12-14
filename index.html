@@ -1,0 +1,532 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-bs-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Amanda Correa: eficiência operacional, padronização de processos, gestão estratégica e dados para empresas de todos os portes.">
+  <title>Amanda Correa | Eficiência operacional — Selecione sua estrategista</title>
+  <meta name="claude:search" content="Portfólio profissional de consultoria em eficiência operacional apresentado como tela de seleção de personagem de videogame, em preto, cinza e roxo neon. A pessoa seleciona a personagem, vê resultados com contadores, troca abas de áreas de atuação e soft skills, filtra cases, escolhe um modo por porte de empresa e envia um formulário de contato.">
+
+  <!-- 1º o framework (Bootstrap 5, em arquivo local), depois o meu CSS.
+       As fontes Audiowide e Exo 2 estão na pasta fonts/ e entram pelo style.css. -->
+  <link rel="stylesheet" href="bootstrap/css/bootstrap.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body id="topo">
+
+  <!-- ===== CABEÇALHO: logo + menu (navbar do Bootstrap) ===== -->
+  <header>
+    <nav class="navbar navbar-expand-lg fixed-top hud-nav" aria-label="Menu principal">
+      <div class="container">
+        <a class="navbar-brand hud-logo" href="#selecao">
+          <span class="hud-logo__tag">P1</span> AMANDA<span class="hud-logo__dot">.correa</span>
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Abrir menu">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="menu">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item"><a class="nav-link" href="#selecao">Início</a></li>
+            <li class="nav-item"><a class="nav-link" href="#sobre">Sobre</a></li>
+            <li class="nav-item"><a class="nav-link" href="#atuacao">Atuação</a></li>
+            <li class="nav-item"><a class="nav-link" href="#cases">Cases</a></li>
+            <li class="nav-item"><a class="nav-link" href="#solucoes">Soluções</a></li>
+            <li class="nav-item"><a class="nav-link hud-nav__cta" href="#contato">Contato</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- ===== 1. SELEÇÃO DE PERSONAGEM (início) ===== -->
+    <section id="selecao" class="secao secao--selecao" aria-labelledby="titulo-selecao">
+      <div class="container">
+        <div class="row g-4 align-items-center">
+
+          <!-- chamada principal -->
+          <div class="col-12 col-lg-5">
+            <p class="hud-rotulo">Jogadora 1 · Modo carreira</p>
+            <h1 class="chamada__titulo" id="titulo-selecao">Empresas não precisam apenas trabalhar mais. <span>Precisam operar melhor.</span></h1>
+            <p class="chamada__texto">Eu sou Amanda Correa e transformo processos desorganizados, operações ineficientes e desafios estratégicos em oportunidades de crescimento. Conecto pessoas, processos, tecnologia e dados para construir operações mais eficientes, estruturadas e escaláveis.</p>
+            <p class="chamada__lema">Menos complexidade. Mais eficiência. Maior impacto.</p>
+            <div class="d-flex flex-wrap gap-2">
+              <a class="btn btn-neon" href="#contato">Transforme sua operação</a>
+              <a class="btn btn-contorno btn-contorno--grande" href="#resultados">Explore meus resultados</a>
+            </div>
+
+            <!-- elenco: só a Amanda está liberada -->
+            <div class="elenco-faixa">
+              <p class="painel__titulo" id="titulo-elenco">Elenco</p>
+              <ul class="elenco" aria-labelledby="titulo-elenco">
+                <li>
+                  <button class="elenco__slot is-ativo" type="button" data-slot="amanda" aria-pressed="true">
+                    <img src="img/amanda-bracos-cruzados.jpg" alt="Miniatura da Amanda como personagem, de braços cruzados" width="600" height="720">
+                    <span>Amanda<small>Disponível</small></span>
+                  </button>
+                </li>
+                <li>
+                  <button class="elenco__slot is-bloqueado" type="button" data-slot="bloqueado" aria-pressed="false">
+                    <span class="elenco__cadeado" aria-hidden="true">?</span>
+                    <span>???<small>Bloqueado</small></span>
+                  </button>
+                </li>
+                <li>
+                  <button class="elenco__slot is-bloqueado" type="button" data-slot="bloqueado" aria-pressed="false">
+                    <span class="elenco__cadeado" aria-hidden="true">?</span>
+                    <span>???<small>Bloqueado</small></span>
+                  </button>
+                </li>
+              </ul>
+              <p class="elenco__dica" id="dica-elenco" aria-live="polite">Só uma estrategista foi desbloqueada nesta temporada.</p>
+            </div>
+          </div>
+
+          <!-- palco com o vídeo da personagem -->
+          <div class="col-12 col-md-6 col-lg-4">
+            <figure class="palco" id="palco">
+              <span class="palco__brilho" aria-hidden="true"></span>
+              <span class="faisca f1" aria-hidden="true"></span>
+              <span class="faisca f2" aria-hidden="true"></span>
+              <span class="faisca f3" aria-hidden="true"></span>
+              <span class="faisca f4" aria-hidden="true"></span>
+              <span class="faisca f5" aria-hidden="true"></span>
+              <span class="faisca f6" aria-hidden="true"></span>
+              <div class="palco__janela">
+                <video class="palco__video" src="img/amanda-personagem.mp4" poster="img/amanda-personagem-capa.jpg" autoplay muted loop playsinline aria-label="Amanda como personagem futurista: jaqueta preta, óculos escuros e brilho roxo ao redor, cruzando os braços"></video>
+              </div>
+              <span class="palco__base" aria-hidden="true"></span>
+              <figcaption class="palco__aviso" id="aviso-selecao" aria-live="polite">Pressione START</figcaption>
+            </figure>
+          </div>
+
+          <!-- ficha da personagem -->
+          <div class="col-12 col-md-6 col-lg-3">
+            <div class="painel ficha">
+              <p class="ficha__nome">Amanda <span>Correa</span></p>
+              <dl class="ficha__dados">
+                <div><dt>Classe</dt><dd>Estrategista de operações</dd></div>
+                <div><dt>Especialidade</dt><dd>Processos, gestão e dados</dd></div>
+                <div><dt>Formação</dt><dd>Eng. Química (UFES) · ADS (Ifes)</dd></div>
+                <div><dt>Base</dt><dd>Alegre · ES</dd></div>
+              </dl>
+              <ul class="ficha__stats">
+                <li><strong>100+</strong> projetos</li>
+                <li><strong>99%</strong> satisfação</li>
+                <li><strong>95%</strong> prazos</li>
+              </ul>
+              <button class="btn btn-neon w-100 mt-4" type="button" id="btn-selecionar">Selecionar personagem</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 2. SOBRE MIM + RESULTADOS ===== -->
+    <section id="sobre" class="secao" aria-labelledby="titulo-sobre">
+      <div class="container">
+        <p class="hud-rotulo">Capítulo 01 · Sobre mim</p>
+        <h2 class="secao__titulo" id="titulo-sobre">Não acredito em crescimento sem estrutura</h2>
+
+        <div class="row g-4 align-items-stretch">
+          <div class="col-12 col-md-5 col-lg-4">
+            <article class="card card-hud h-100">
+              <img src="img/amanda-bracos-cruzados.jpg" class="card-img-top card-hud__img" alt="Amanda de jaqueta de couro preta e óculos escuros, braços cruzados, com brilho roxo em volta" width="600" height="720">
+              <div class="card-body">
+                <h3 class="card-title h5">Eficiência para todos os portes</h3>
+                <p class="card-text">Acredito que a eficiência operacional não deve ser privilégio de grandes organizações. Pequenos negócios também precisam de processos claros, responsabilidades definidas e informações confiáveis para crescer.</p>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-12 col-md-7 col-lg-8">
+            <article class="painel h-100">
+              <h3 class="h4">Minha atuação</h3>
+              <p>Minha atuação é direcionada à <strong>eficiência operacional</strong>, <strong>padronização de processos</strong>, <strong>gestão estratégica</strong> e <strong>melhoria contínua</strong>.</p>
+              <p>Ao longo da minha trajetória, participei de mais de 100 projetos de diferentes segmentos, enfrentando desafios de organização de operações, recuperação de entregas, coordenação de equipes e melhoria de indicadores.</p>
+              <p>Desenvolvi uma visão multidisciplinar que combina gestão, tecnologia e dados para identificar gargalos, estruturar soluções e transformar planejamento em execução. Meu objetivo é ajudar empresas de diferentes portes a reduzir desperdícios, eliminar retrabalho, melhorar a produtividade e construir operações preparadas para evoluir.</p>
+              <p class="destaque">Não trabalho apenas para manter operações funcionando. Trabalho para fazê-las funcionar melhor.</p>
+            </article>
+          </div>
+        </div>
+
+        <!-- resultados: os números sobem quando aparecem na tela (main.js) -->
+        <div class="resultados" id="resultados">
+          <h3 class="resultados__titulo">Resultados não são promessas. <span>São evidências.</span></h3>
+          <div class="row g-4">
+            <div class="col-12 col-md-4">
+              <div class="placar">
+                <p class="placar__numero"><span class="contagem" data-alvo="100">0</span>%</p>
+                <p class="placar__rotulo">Padronização de processos críticos</p>
+              </div>
+            </div>
+            <div class="col-12 col-md-4">
+              <div class="placar">
+                <p class="placar__numero"><span class="contagem" data-alvo="99">0</span>%</p>
+                <p class="placar__rotulo">Satisfação entre os clientes atendidos</p>
+              </div>
+            </div>
+            <div class="col-12 col-md-4">
+              <div class="placar">
+                <p class="placar__numero"><span class="contagem" data-alvo="95">0</span>%</p>
+                <p class="placar__rotulo">Prazos cumpridos após a reestruturação</p>
+              </div>
+            </div>
+          </div>
+          <div class="row g-4 mt-1 align-items-center">
+            <div class="col-12 col-lg-8">
+              <p class="mb-0">Minha experiência envolve padronização de processos críticos, recuperação de projetos atrasados, melhoria da satisfação de clientes e transformação de desempenho organizacional. Cada resultado representa planejamento, organização, liderança e acompanhamento de indicadores. Meu foco não é apenas executar atividades: é gerar melhorias que possam ser percebidas, acompanhadas e mensuradas.</p>
+            </div>
+            <div class="col-12 col-lg-4 text-lg-end">
+              <a class="btn btn-neon" href="#cases">Conheça meus cases</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- linha do tempo: as "fases" já jogadas -->
+        <article class="painel mt-5">
+          <h3 class="h5">Fases concluídas</h3>
+          <ol class="fases">
+            <li class="fases__item"><span class="fases__ano">2026 — hoje</span><strong>Gerente de projetos · Mychooice</strong><span>Estruturo processos internos e cuido da esteira de desenvolvimento de ponta a ponta.</span></li>
+            <li class="fases__item"><span class="fases__ano">2024 — 2026</span><strong>Gestão de Projetos de Tecnologia · CroSoften</strong><span>Mais de 100 produtos digitais e até 50 projetos ativos ao mesmo tempo.</span></li>
+            <li class="fases__item"><span class="fases__ano">2024 — 2025</span><strong>Assessora e supervisora de projetos · CREA Jr-ES</strong><span>Planejamento e acompanhamento do portfólio de projetos do núcleo.</span></li>
+            <li class="fases__item fases__item--extra"><span class="fases__ano">2023</span><strong>Assessora de conteúdo · Semana Acadêmica de Eng. Química da UFES</strong><span>Grade de palestras, contato com palestrantes e jornada do congressista.</span></li>
+            <li class="fases__item fases__item--extra"><span class="fases__ano">2021 — 2022</span><strong>Vice-presidente · AIChE UFES</strong><span>Patrocínios, parcerias, finanças e planejamento estratégico do capítulo.</span></li>
+            <li class="fases__item fases__item--extra"><span class="fases__ano">2020 — 2021</span><strong>Assistente de vendas · Água Mineral L’Aqua</strong><span>Dados de produção e vendas e apoio às certificações ISO 22000 e ABNT PE-414.</span></li>
+            <li class="fases__item fases__item--extra"><span class="fases__ano">2014 — 2020</span><strong>Vendedora autônoma</strong><span>Negócio próprio online: vendas, identidade visual, marketing e finanças.</span></li>
+          </ol>
+          <button class="btn btn-contorno mt-2" type="button" id="btn-fases" aria-expanded="false">Ver todas as fases</button>
+        </article>
+      </div>
+    </section>
+
+    <!-- ===== 3. ÁREAS DE ATUAÇÃO + SOFT SKILLS — abas feitas por mim ===== -->
+    <section id="atuacao" class="secao" aria-labelledby="titulo-atuacao">
+      <div class="container">
+        <p class="hud-rotulo">Capítulo 02 · Árvore de habilidades</p>
+        <h2 class="secao__titulo" id="titulo-atuacao">Áreas de atuação</h2>
+
+        <div class="abas" role="tablist" aria-label="Habilidades">
+          <button class="abas__botao is-ativa" type="button" role="tab" id="aba-areas" aria-controls="painel-areas" aria-selected="true">Áreas de atuação</button>
+          <button class="abas__botao" type="button" role="tab" id="aba-soft" aria-controls="painel-soft" aria-selected="false" tabindex="-1">Soft skills</button>
+          <button class="abas__botao" type="button" role="tab" id="aba-inventario" aria-controls="painel-inventario" aria-selected="false" tabindex="-1">Inventário</button>
+          <button class="abas__botao" type="button" role="tab" id="aba-certificados" aria-controls="painel-certificados" aria-selected="false" tabindex="-1">Certificados</button>
+        </div>
+
+        <div class="painel painel--abas">
+          <!-- painel 1: as 6 áreas do briefing -->
+          <div class="abas__painel" id="painel-areas" role="tabpanel" aria-labelledby="aba-areas">
+            <div class="row g-3">
+              <div class="col-12 col-md-6 col-lg-4">
+                <article class="habilidade">
+                  <p class="habilidade__nivel">Habilidade 1</p>
+                  <h3 class="h6">Padronização de processos</h3>
+                  <p>Transformo rotinas desorganizadas em processos claros, consistentes e replicáveis: mapeamento de fluxos, responsabilidades definidas, procedimentos documentados e padrões operacionais.</p>
+                  <p class="habilidade__lema">Menos erros. Mais consistência.</p>
+                </article>
+              </div>
+              <div class="col-12 col-md-6 col-lg-4">
+                <article class="habilidade">
+                  <p class="habilidade__nivel">Habilidade 2</p>
+                  <h3 class="h6">Eficiência operacional</h3>
+                  <p>Eficiência não é fazer mais a qualquer custo: é usar melhor os recursos. Identifico gargalos e simplifico rotinas para otimizar tempo, pessoas e recursos sem perder qualidade.</p>
+                  <p class="habilidade__lema">Menos desperdício. Mais produtividade.</p>
+                </article>
+              </div>
+              <div class="col-12 col-md-6 col-lg-4">
+                <article class="habilidade">
+                  <p class="habilidade__nivel">Habilidade 3</p>
+                  <h3 class="h6">Indicadores de desempenho</h3>
+                  <p>O que não é acompanhado dificilmente melhora. Uso indicadores para acompanhar operações, encontrar desvios e dar aos gestores visibilidade para priorizar melhorias.</p>
+                  <p class="habilidade__lema">Mais visibilidade. Decisões mais estratégicas.</p>
+                </article>
+              </div>
+              <div class="col-12 col-md-6 col-lg-4">
+                <article class="habilidade">
+                  <p class="habilidade__nivel">Habilidade 4</p>
+                  <h3 class="h6">Estrutura e governança</h3>
+                  <p>Crescer sem estrutura transforma oportunidades em problemas. Organizo fluxos, responsabilidades e mecanismos de acompanhamento para a operação depender menos de controles improvisados.</p>
+                  <p class="habilidade__lema">Mais estrutura. Mais capacidade de crescimento.</p>
+                </article>
+              </div>
+              <div class="col-12 col-md-6 col-lg-4">
+                <article class="habilidade">
+                  <p class="habilidade__nivel">Habilidade 5</p>
+                  <h3 class="h6">Dados e integração</h3>
+                  <p>Meus estudos em Engenharia de Dados abrangem Python, SQL, ETL, modelagem de dados, pipelines e infraestrutura. Uso essa base para integrar informações e garantir dados confiáveis.</p>
+                  <p class="habilidade__lema">Dados organizados. Decisões mais confiáveis.</p>
+                </article>
+              </div>
+              <div class="col-12 col-md-6 col-lg-4">
+                <article class="habilidade">
+                  <p class="habilidade__nivel">Habilidade 6</p>
+                  <h3 class="h6">Estratégia e execução</h3>
+                  <p>Planejamento, priorização de demandas, coordenação de equipes, gestão de stakeholders e acompanhamento de entregas, conectando objetivos de negócio à execução.</p>
+                  <p class="habilidade__lema">Menos estagnação. Mais execução.</p>
+                </article>
+              </div>
+            </div>
+          </div>
+
+          <!-- painel 2: soft skills -->
+          <div class="abas__painel" id="painel-soft" role="tabpanel" aria-labelledby="aba-soft" hidden>
+            <ul class="soft">
+              <li><strong>Liderança estratégica</strong><span>Organizo equipes, alinho prioridades e direciono esforços para objetivos compartilhados.</span></li>
+              <li><strong>Pensamento analítico</strong><span>Avalio cenários, identifico causas de problemas e uso informações para fundamentar decisões.</span></li>
+              <li><strong>Resolução de problemas</strong><span>Encaro obstáculos como oportunidades para revisar processos e desenvolver soluções.</span></li>
+              <li><strong>Comunicação assertiva</strong><span>Transformo informações complexas em alinhamentos claros entre pessoas, equipes e gestores.</span></li>
+              <li><strong>Adaptabilidade</strong><span>Ajusto estratégias e prioridades conforme as necessidades do negócio e as mudanças do cenário.</span></li>
+              <li><strong>Visão sistêmica</strong><span>Analiso como pessoas, processos, recursos e tecnologia se conectam e influenciam a operação.</span></li>
+            </ul>
+          </div>
+
+          <!-- painel 3: ferramentas -->
+          <div class="abas__painel" id="painel-inventario" role="tabpanel" aria-labelledby="aba-inventario" hidden>
+            <ul class="inventario">
+              <li><span class="inventario__icone" aria-hidden="true">Py</span>Python</li>
+              <li><span class="inventario__icone" aria-hidden="true">SQL</span>SQL</li>
+              <li><span class="inventario__icone" aria-hidden="true">ETL</span>ETL e pipelines</li>
+              <li><span class="inventario__icone" aria-hidden="true">BI</span>Power BI</li>
+              <li><span class="inventario__icone" aria-hidden="true">St</span>Streamlit</li>
+              <li><span class="inventario__icone" aria-hidden="true">6σ</span>Lean Six Sigma</li>
+              <li><span class="inventario__icone" aria-hidden="true">M</span>MASP</li>
+              <li><span class="inventario__icone" aria-hidden="true">PCP</span>Planejamento e controle da produção</li>
+              <li><span class="inventario__icone" aria-hidden="true">&lt;/&gt;</span>HTML, CSS e JavaScript</li>
+            </ul>
+          </div>
+
+          <!-- painel 4: certificados -->
+          <div class="abas__painel" id="painel-certificados" role="tabpanel" aria-labelledby="aba-certificados" hidden>
+            <ul class="certificados">
+              <li><strong>Inteligência Artificial: eleve sua produtividade e acelere sua carreira</strong><span>Escola Conquer · 2024</span></li>
+              <li><strong>MASP: Metodologia de Análise e Resolução de Problemas</strong><span>Grupo Voitto · 2023</span></li>
+              <li><strong>Treinamento em Yellow Belt</strong><span>Grupo Voitto · 2023</span></li>
+              <li><strong>Fundamentos de Planejamento e Controle da Produção</strong><span>Grupo Voitto · 2023</span></li>
+              <li><strong>Gerenciamento de Projetos</strong><span>Bitavel Tecnologia · 2022</span></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 4. CASES — filtro e briefing feitos por mim ===== -->
+    <section id="cases" class="secao" aria-labelledby="titulo-cases">
+      <div class="container">
+        <p class="hud-rotulo">Capítulo 03 · Missões concluídas</p>
+        <h2 class="secao__titulo" id="titulo-cases">Cases</h2>
+
+        <div class="filtros" role="group" aria-label="Filtrar cases">
+          <button class="filtros__botao is-ativo" type="button" data-filtro="todas" aria-pressed="true">Todos</button>
+          <button class="filtros__botao" type="button" data-filtro="processos" aria-pressed="false">Processos</button>
+          <button class="filtros__botao" type="button" data-filtro="gestao" aria-pressed="false">Gestão</button>
+          <button class="filtros__botao" type="button" data-filtro="dados" aria-pressed="false">Dados</button>
+        </div>
+        <p class="filtros__contagem" id="contagem-missoes" aria-live="polite">6 cases na tela</p>
+
+        <div class="row g-4">
+          <div class="col-12 col-md-6 col-lg-4 missao-col" data-categoria="processos">
+            <article class="card card-hud missao h-100">
+              <div class="card-body d-flex flex-column">
+                <p class="missao__rank">Rank S · Melhoria contínua</p>
+                <h3 class="card-title h5">Pré-ENEM Social da UFES</h3>
+                <p class="card-text">Sistema de acompanhamento com diagnóstico de gargalos e ciclos de feedback: a frequência média das aulas cresceu 66,7%.</p>
+                <p class="missao__tags">Diagnóstico · Indicadores · Feedback</p>
+                <button class="btn btn-contorno mt-auto" type="button" data-briefing="preenem">Ver briefing</button>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-12 col-md-6 col-lg-4 missao-col" data-categoria="gestao">
+            <article class="card card-hud missao h-100">
+              <div class="card-body d-flex flex-column">
+                <p class="missao__rank">Rank S · Gestão de portfólio</p>
+                <h3 class="card-title h5">50 projetos ao mesmo tempo</h3>
+                <p class="card-text">Coordenação de squads multidisciplinares e clientes de grande visibilidade, do design ao desenvolvimento final.</p>
+                <p class="missao__tags">Stakeholders · Recursos · Crises</p>
+                <button class="btn btn-contorno mt-auto" type="button" data-briefing="crosoften">Ver briefing</button>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-12 col-md-6 col-lg-4 missao-col" data-categoria="processos">
+            <article class="card card-hud missao h-100">
+              <div class="card-body d-flex flex-column">
+                <p class="missao__rank">Rank A · Estruturação</p>
+                <h3 class="card-title h5">Processos internos da Mychooice</h3>
+                <p class="card-text">Estruturação dos processos que sustentam a escalabilidade do negócio e da esteira de desenvolvimento.</p>
+                <p class="missao__tags">Processos · Escala · Clientes</p>
+                <button class="btn btn-contorno mt-auto" type="button" data-briefing="mychooice">Ver briefing</button>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-12 col-md-6 col-lg-4 missao-col" data-categoria="dados">
+            <article class="card card-hud missao h-100">
+              <div class="card-body d-flex flex-column">
+                <p class="missao__rank">Rank A · Dados e IA</p>
+                <h3 class="card-title h5">Monitor de reator industrial</h3>
+                <p class="card-text">Pipeline em Python que detecta anomalias num processo industrial, com dashboard de KPIs em Streamlit.</p>
+                <p class="missao__tags">Python · Machine Learning · KPIs</p>
+                <button class="btn btn-contorno mt-auto" type="button" data-briefing="reator">Ver briefing</button>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-12 col-md-6 col-lg-4 missao-col" data-categoria="gestao">
+            <article class="card card-hud missao h-100">
+              <div class="card-body d-flex flex-column">
+                <p class="missao__rank">Rank A · Liderança</p>
+                <h3 class="card-title h5">Portfólio da CREA Jr-ES</h3>
+                <p class="card-text">Planejamento e supervisão das iniciativas estratégicas do núcleo, alinhadas aos objetivos de longo prazo.</p>
+                <p class="missao__tags">Planejamento · Equipes</p>
+                <button class="btn btn-contorno mt-auto" type="button" data-briefing="creajr">Ver briefing</button>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-12 col-md-6 col-lg-4 missao-col" data-categoria="processos">
+            <article class="card card-hud missao h-100">
+              <div class="card-body d-flex flex-column">
+                <p class="missao__rank">Rank B · Qualidade</p>
+                <h3 class="card-title h5">Certificações ISO 22000 e PE-414</h3>
+                <p class="card-text">Apoio às validações de certificação e planilhas de produção e vendas para apoiar decisões.</p>
+                <p class="missao__tags">Qualidade · Conformidade · Dados</p>
+                <button class="btn btn-contorno mt-auto" type="button" data-briefing="laqua">Ver briefing</button>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 5. SOLUÇÕES POR PORTE ("modos de jogo") ===== -->
+    <section id="solucoes" class="secao" aria-labelledby="titulo-solucoes">
+      <div class="container">
+        <p class="hud-rotulo">Capítulo 04 · Business Solutions</p>
+        <h2 class="secao__titulo" id="titulo-solucoes">Escolha o seu modo</h2>
+        <p class="secao__intro">Não importa o tamanho da operação. Processos eficientes fazem diferença.</p>
+
+        <div class="row g-4">
+          <div class="col-12 col-lg-4">
+            <article class="modo h-100">
+              <p class="modo__nivel">Modo 1 · <span>●</span>○○</p>
+              <h3 class="h5">Pequenos negócios</h3>
+              <p>Ajudo a transformar rotinas informais em processos organizados, com responsabilidades claras, procedimentos documentados e mais controle das atividades. Soluções práticas, compatíveis com os recursos de cada negócio.</p>
+              <button class="btn btn-contorno mt-auto" type="button" data-modo="pequeno">Escolher este modo</button>
+            </article>
+          </div>
+          <div class="col-12 col-lg-4">
+            <article class="modo h-100">
+              <p class="modo__nivel">Modo 2 · <span>●●</span>○</p>
+              <h3 class="h5">Médias empresas</h3>
+              <p>Identificação de gargalos, padronização de atividades entre equipes e estruturação de indicadores de desempenho, melhorando a comunicação entre setores e fortalecendo a capacidade de crescimento.</p>
+              <button class="btn btn-contorno mt-auto" type="button" data-modo="medio">Escolher este modo</button>
+            </article>
+          </div>
+          <div class="col-12 col-lg-4">
+            <article class="modo h-100">
+              <p class="modo__nivel">Modo 3 · <span>●●●</span></p>
+              <h3 class="h5">Grandes organizações</h3>
+              <p>Experiência com projetos complexos, equipes multidisciplinares e processos críticos para iniciativas de governança, melhoria contínua e eficiência, conectando visão estratégica e execução.</p>
+              <button class="btn btn-contorno mt-auto" type="button" data-modo="grande">Escolher este modo</button>
+            </article>
+          </div>
+        </div>
+        <p class="destaque destaque--centro">A complexidade muda. A necessidade de eficiência permanece.</p>
+      </div>
+    </section>
+
+    <!-- ===== 6. CONTATO (formulário) ===== -->
+    <section id="contato" class="secao" aria-labelledby="titulo-contato">
+      <div class="container">
+        <p class="hud-rotulo">Capítulo final · Contato</p>
+        <h2 class="secao__titulo" id="titulo-contato">Vamos melhorar sua operação</h2>
+
+        <div class="row g-4">
+          <div class="col-12 col-lg-7">
+            <form id="form-contato" class="painel" novalidate>
+              <div class="row g-3">
+                <div class="col-12 col-md-6">
+                  <label for="nome" class="form-label">Nome</label>
+                  <input type="text" class="form-control campo" id="nome" name="nome" autocomplete="name" required>
+                  <div class="invalid-feedback">Diga seu nome para a Amanda saber com quem vai falar.</div>
+                </div>
+                <div class="col-12 col-md-6">
+                  <label for="email" class="form-label">E-mail</label>
+                  <input type="email" class="form-control campo" id="email" name="email" autocomplete="email" required>
+                  <div class="invalid-feedback">Digite um e-mail válido, por exemplo nome@empresa.com.</div>
+                </div>
+                <div class="col-12">
+                  <label for="porte" class="form-label">Porte da operação</label>
+                  <select class="form-select campo" id="porte" name="porte">
+                    <option value="pequeno">Pequeno negócio</option>
+                    <option value="medio">Média empresa</option>
+                    <option value="grande">Grande organização</option>
+                    <option value="outro">Ainda não sei / outro</option>
+                  </select>
+                </div>
+                <div class="col-12">
+                  <label for="mensagem" class="form-label">Qual é o desafio da sua operação?</label>
+                  <textarea class="form-control campo" id="mensagem" name="mensagem" rows="5" maxlength="500" required aria-describedby="contador"></textarea>
+                  <div class="invalid-feedback">Conte em poucas palavras o desafio da sua operação.</div>
+                  <p class="contador" id="contador">0 / 500 caracteres</p>
+                </div>
+                <div class="col-12">
+                  <button type="submit" class="btn btn-neon w-100">Vamos melhorar sua operação</button>
+                </div>
+              </div>
+              <div class="retorno" id="retorno" role="status" aria-live="polite"></div>
+            </form>
+          </div>
+
+          <div class="col-12 col-lg-5">
+            <aside class="painel h-100" aria-labelledby="titulo-canais">
+              <h3 class="h5" id="titulo-canais">Outros canais</h3>
+              <p>Prefere conversar fora do jogo? Me encontre no LinkedIn, onde compartilho projetos de processos, gestão e dados.</p>
+              <a class="btn btn-contorno" href="https://www.linkedin.com/in/amanda-pereira-correa-8589b7218/" target="_blank" rel="noopener">LinkedIn da Amanda</a>
+              <dl class="ficha__dados mt-4">
+                <div><dt>Base</dt><dd>Alegre · ES</dd></div>
+                <div><dt>Atende</dt><dd>Pequenos, médios e grandes</dd></div>
+                <div><dt>Status</dt><dd class="status-online">Online</dd></div>
+              </dl>
+            </aside>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- janela do briefing (modal do Bootstrap aberto pelo meu main.js) -->
+  <div class="modal fade" id="modal-briefing" tabindex="-1" aria-labelledby="briefing-titulo" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content modal-hud">
+        <div class="modal-header">
+          <h2 class="modal-title h5" id="briefing-titulo">Briefing</h2>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Fechar"></button>
+        </div>
+        <div class="modal-body">
+          <p class="missao__rank" id="briefing-status"></p>
+          <p id="briefing-texto"></p>
+          <p class="missao__tags" id="briefing-extra"></p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- botão voltar ao topo (aparece com a rolagem, pelo main.js) -->
+  <button class="topo" type="button" id="btn-topo" aria-label="Voltar ao topo">▲</button>
+
+  <!-- ===== RODAPÉ ===== -->
+  <footer class="rodape">
+    <div class="container d-flex flex-column flex-md-row justify-content-between gap-2">
+      <p>© 2026 Amanda Correa · Menos complexidade. Mais eficiência. Maior impacto.</p>
+      <p><a href="https://www.linkedin.com/in/amanda-pereira-correa-8589b7218/" target="_blank" rel="noopener">LinkedIn</a> · <a href="#contato">Contato</a></p>
+    </div>
+  </footer>
+
+  <!-- 1º o JS do framework, depois o meu -->
+  <script src="bootstrap/js/bootstrap.bundle.min.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
